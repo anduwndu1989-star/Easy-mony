@@ -1,11 +1,17 @@
-<div align="center">
+# EthioPay (ኢትዮ-ፔይ) Android App
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+በ Jetpack Compose እና Room የተሰራ የአማርኛ የሞባይል ዋሌት መተግበሪያ።
 
-  <h1>Built with AI Studio</h2>
+## በ GitHub ወደ ስልክዎ APK ለመጫን (How to build & install via GitHub)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. በ AI Studio **Settings** ሜኑ በኩል ፕሮጀክቱን ወደ **GitHub** ይላኩ (Push to GitHub)። (ወይም በቀጥታ ከ AI Studio Settings ሜኑ APK ማመንጨት ይችላሉ።)
+2. በ GitHub ሪፖዚቶሪዎ ውስጥ **Actions** የሚለውን ታብ ይክፈቱ።
+3. **Build EthioPay APK** የሚለው የስራ ሂደት ሲጠናቀቅ፣ ከታች **Artifacts** ስር **EthioPay-APK** የሚለውን ፋይል ያውርዱ።
+4. የወረደውን zip ፋይል ከፍተው `app-debug.apk` የሚለውን በአንድሮይድ ስልክዎ ላይ ይጫኑ (ከማይታወቁ ምንጮች መጫንን / Install unknown apps ይፍቀዱ)።
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## በኮምፒውተር APK ለማመንጨት (Local build)
 
-</div>
+```bash
+./gradlew :app:assembleDebug
+```
+ፋይሉ በ `app/build/outputs/apk/debug/app-debug.apk` ይገኛል።

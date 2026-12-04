@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">EthioPay</string>
+
+    <!-- Header & Balance -->
+    <string name="greeting_hello">ሰላም፣</string>
+    <string name="default_user_name">አበበ ከበደ</string>
+    <string name="default_user_phone">0911223344</string>
+    <string name="brand_badge">EthioPay</string>
+    <string name="balance_label">ያለዎት ቀሪ ሂሳብ (ብር)</string>
+    <string name="currency_etb">ETB</string>
+    <string name="currency_birr">ብር</string>
+    <string name="balance_hidden_mask">•••••• ETB</string>
+    <string name="cd_toggle_balance_visibility">ቀሪ ሂሳብ አሳይ ወይም ደብቅ</string>
+    <string name="cd_reset_wallet">የሙከራ ሂሳብ ወደ መጀመሪያ መልስ</string>
+    <string name="wallet_reset_success">ሂሳብዎ ወደ 15,000.00 ብር ተመልሷል።</string>
+
+    <!-- Services -->
+    <string name="service_send_money_short">ገንዘብ ላክ</string>
+    <string name="service_send_money_title">ገንዘብ መላኪያ</string>
+    <string name="service_send_money_target_label">የተቀባይ ስልክ ቁጥር</string>
+    <string name="service_send_money_placeholder">ለምሳሌ፡ 0912345678</string>
+
+    <string name="service_airtime_short">አየር ሰዓት</string>
+    <string name="service_airtime_title">አየር ሰዓት መሙያ</string>
+    <string name="service_airtime_target_label">ስልክ ቁጥር</string>
+    <string name="service_airtime_placeholder">ለምሳሌ፡ 0911223344</string>
+
+    <string name="service_merchant_short">ክፍያ ፈጽም</string>
+    <string name="service_merchant_title">የነጋዴ ክፍያ (Merchant)</string>
+    <string name="service_merchant_target_label">የነጋዴ ኮድ (Merchant ID)</string>
+    <string name="service_merchant_placeholder">ለምሳሌ፡ 884512</string>
+
+    <string name="service_bank_short">ወደ ባንክ</string>
+    <string name="service_bank_title">ወደ ባንክ ማስተላለፊያ</string>
+    <string name="service_bank_target_label">የባንክ ሂሳብ ቁጥር</string>
+    <string name="service_bank_placeholder">ለምሳሌ፡ 100023456789</string>
+
+    <string name="service_bill_short">ቢል ክፍያ</string>
+    <string name="service_bill_title">የመብራት/ውሃ ክፍያ</string>
+    <string name="service_bill_target_label">የደንበኛ ቁጥር (Bill ID)</string>
+    <string name="service_bill_placeholder">ለምሳሌ፡ ELP-904321</string>
+
+    <string name="service_deposit_short">ገንዘብ አስገባ</string>
+    <string name="service_deposit_title">ወደ ዋሌት ገንዘብ ማስገቢያ</string>
+    <string name="service_deposit_source_label">የኤጀንት ወይም የባንክ መግለጫ</string>
+    <string name="service_deposit_default_source">በኤጀንት የገባ ገንዘብ</string>
+    <string name="service_deposit_confirm">ገንዘብ አስገባ</string>
+
+    <!-- Transactions -->
+    <string name="recent_transactions_title">የቅርብ ጊዜ ግብይቶች</string>
+    <string name="filter_all">ሁሉም</string>
+    <string name="filter_credit">ገቢ</string>
+    <string name="filter_debit">ወጪ</string>
+    <string name="empty_transactions_title">ምንም ግብይት የለም</string>
+    <string name="empty_transactions_subtitle">በዚህ ምድብ የተመዘገበ ግብይት አልተገኘም።</string>
+    <string name="initial_tx_title">ከባንክ የገባ ገንዘብ</string>
+    <string name="initial_tx_time">ዛሬ፣ 04:30</string>
+    <string name="today_prefix">ዛሬ፣</string>
+
+    <!-- Transaction Sheet -->
+    <string name="amount_label">የገንዘብ መጠን (በብር)</string>
+    <string name="amount_placeholder">0.00</string>
+    <string name="pin_label">የይለፍ ቃል (PIN)</string>
+    <string name="pin_placeholder">****</string>
+    <string name="btn_confirm_send">አረጋግጥ እና ላክ</string>
+    <string name="btn_cancel">ሰርዝ</string>
+    <string name="btn_close">ዝጋ</string>
+
+    <!-- Validation & Feedback -->
+    <string name="error_invalid_input">እባክዎ ትክክለኛ መረጃ እና የገንዘብ መጠን ያስገቡ!</string>
+    <string name="error_invalid_pin">እባክዎ ባለ 4 አሃዝ የይለፍ ቃል (PIN) ያስገቡ!</string>
+    <string name="error_insufficient_balance">ይቅርታ! በቂ ቀሪ ሂሳብ የለዎትም።</string>
+    <string name="success_payment_format">%1$s ብር በተሳካ ሁኔታ ተልኳል!</string>
+    <string name="success_deposit_format">%1$s ብር ወደ ሂሳብዎ ገብቷል!</string>
+
+    <!-- Receipt Dialog -->
+    <string name="receipt_title">የግብይት ደረሰኝ</string>
+    <string name="receipt_status_success">ተሳክቷል</string>
+    <string name="receipt_type_label">የግብይት አይነት</string>
+    <string name="receipt_type_credit">ገቢ</string>
+    <string name="receipt_type_debit">ወጪ</string>
+    <string name="receipt_target_label">መድረሻ / ምንጭ</string>
+    <string name="receipt_time_label">ጊዜ</string>
+    <string name="receipt_amount_label">መጠን</string>
+    <string name="receipt_reference_label">መለያ ቁጥር</string>
+</resources>

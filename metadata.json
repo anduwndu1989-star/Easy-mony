@@ -1,0 +1,6 @@
+{
+  "name": "EthioPay",
+  "description": "Amharic mobile wallet app for money transfers, airtime top-ups, merchant payments, bank transfers, bill payments, and transaction history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
